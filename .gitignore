@@ -1,0 +1,72 @@
+# Entorno virtual
+
+venv/
+env/
+
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Archivos de entorno
+
+.env
+.env.*
+
+# Base de datos
+
+db.sqlite3
+db.sqlite3-journal
+
+# Archivos estáticos recolectados
+
+staticfiles/
+
+# Media (uploads de usuarios)
+
+media/
+
+# Logs
+
+*.log
+
+# Archivos de sistema (Windows)
+
+Thumbs.db
+Desktop.ini
+
+# Archivos de sistema (Mac por si acaso)
+
+.DS_Store
+
+# IDEs / Editores
+
+.vscode/
+.idea/
+
+# PyCharm
+
+*.iml
+
+# Archivos de testing / coverage
+
+.coverage
+htmlcov/
+
+# Migrations (opcional: ver nota abajo)
+
+# */migrations/
+
+# !*/migrations/**init**.py
+
+# Archivos temporales
+
+*.swp
+*.swo
+
+# Docker (si lo usas luego)
+
+*.pid
+*.seed
+*.pid.lock
